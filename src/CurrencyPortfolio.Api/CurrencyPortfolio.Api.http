@@ -1,0 +1,16 @@
+@CurrencyPortfolio.Api_HostAddress = http://localhost:5135
+
+GET {{CurrencyPortfolio.Api_HostAddress}}/health
+Accept: application/json
+
+###
+
+GET {{CurrencyPortfolio.Api_HostAddress}}/api/wallets
+Accept: application/json
+
+###
+
+GET {{CurrencyPortfolio.Api_HostAddress}}/api/exchange-rates/latest
+Accept: application/json
+
+###

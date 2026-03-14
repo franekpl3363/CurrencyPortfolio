@@ -1,0 +1,34 @@
+﻿
+# === IDE ===
+.vs/
+.vscode/settings.json
+
+# === Build outputs ===
+bin/
+obj/
+out/
+dist/
+node_modules/
+publish/
+
+# === .NET ===
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.db
+*.db-shm
+*.db-wal
+
+# === NuGet ===
+*.nupkg
+**/[Pp]ackages/*
+
+# === Test results ===
+TestResults/
+coverage/
+
+# === OS files ===
+Thumbs.db
+Desktop.ini
+.DS_Store
